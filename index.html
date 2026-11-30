@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@herojunjun.xx · 오사카·일본 여행 꿀팁 &amp; 티켓 모음</title>
+<meta name="description" content="아이랑 다녀온 오사카 여행 기록 · 준비물부터 티켓까지">
+<meta name="theme-color" content="#F8F5F0">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://kkualulu.github.io/herojunjun.xx_media/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="@herojunjun.xx · 오사카·일본 여행 꿀팁 &amp; 티켓 모음">
+<meta property="og:description" content="아이랑 다녀온 오사카 여행 기록 · 준비물부터 티켓까지">
+<meta property="og:url" content="https://kkualulu.github.io/herojunjun.xx_media/">
+<meta property="og:image" content="https://kkualulu.github.io/herojunjun.xx_media/profile.jpg">
+<meta property="og:site_name" content="@herojunjun.xx">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="profile.jpg">
+<link rel="apple-touch-icon" href="profile.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --paper: #F8F5F0;
+  --cream: #FFFDF9;
+  --ink: #171310;
+  --ink-soft: #4C453E;
+  --muted: #8A827A;
+  --line: #EFE8DE;
+  --accent: #0E7C6B;
+  --accent-deep: #0A5B4E;
+  --accent-soft: #DFF0EB;
+  --radius: 22px;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+          "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+.glow { position: fixed; inset: 0; z-index: -1; pointer-events: none; background:
+  radial-gradient(58vw 58vw at 12% -6%, #FFE9DA 0%, rgba(255,233,218,0) 62%),
+  radial-gradient(64vw 64vw at 96% 6%, var(--accent-soft) 0%, rgba(223,240,235,0) 60%),
+  radial-gradient(70vw 70vw at 50% 108%, #F3E7D8 0%, rgba(243,231,216,0) 64%),
+  var(--paper); }
+.wrap {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: max(30px, env(safe-area-inset-top)) 18px calc(30px + env(safe-area-inset-bottom));
+}
+.hero { text-align: center; padding: 6px 6px 4px; }
+.avatar {
+  display: block; width: 88px; height: 88px; margin: 0 auto 14px;
+  border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--cream);
+  box-shadow: 0 10px 24px rgba(23,19,16,.12), 0 2px 6px rgba(23,19,16,.06);
+}
+.avatar--mono {
+  display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-deep);
+  font-size: 34px; font-weight: 700;
+}
+h1.handle {
+  margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.03em;
+  color: var(--ink);
+}
+h1.handle a { color: inherit; text-decoration: none; }
+.tagline {
+  margin: 7px 0 0; font-size: 14.5px; font-weight: 600; color: var(--ink-soft);
+}
+.bio { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+.chips {
+  display: flex; flex-wrap: wrap; gap: 6px; justify-content: center;
+  margin: 14px 0 0; padding: 0; list-style: none;
+}
+.chips li {
+  font-size: 11.5px; font-weight: 600; color: var(--accent-deep);
+  background: rgba(223,240,235,.75); border: 1px solid rgba(14,124,107,.12);
+  border-radius: 999px; padding: 4px 10px;
+}
+.sec { margin-top: 26px; }
+.sec-label {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 12px; padding: 0 4px;
+  font-size: 11.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--muted);
+}
+.sec-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.links li {
+  opacity: 0; transform: translateY(8px);
+  animation: rise .55s cubic-bezier(.22,.61,.36,1) forwards;
+  animation-delay: calc(var(--i, 0) * 55ms + 90ms);
+}
+@keyframes rise { to { opacity: 1; transform: none; } }
+a.card, a.row {
+  position: relative; display: flex; align-items: center; gap: 12px;
+  width: 100%; text-decoration: none; color: inherit;
+  background: rgba(255,255,255,.82);
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: var(--radius);
+  padding: 10px 12px 10px 10px;
+  box-shadow: 0 8px 20px rgba(23,19,16,.06), 0 1px 2px rgba(23,19,16,.04);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+a.row {
+  padding: 12px 14px; border-radius: 18px;
+  background: rgba(255,255,255,.6);
+}
+a.card:active, a.row:active {
+  transform: scale(.985);
+  box-shadow: 0 4px 12px rgba(23,19,16,.07);
+  background: rgba(255,255,255,.95);
+}
+a.card:focus-visible, a.row:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (hover: hover) {
+  a.card:hover, a.row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(23,19,16,.1), 0 2px 4px rgba(23,19,16,.05);
+  }
+}
+.thumb {
+  position: relative; flex: 0 0 auto; width: 64px; height: 80px;
+  border-radius: 15px; overflow: hidden; background: var(--accent-soft);
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb--icon {
+  display: grid; place-items: center; font-size: 26px;
+  background: linear-gradient(150deg, #E9F4F0 0%, #FFF1E6 100%);
+}
+.row1 { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+.badge {
+  flex: 0 0 auto;
+  font-size: 10px; font-weight: 800; letter-spacing: -.01em;
+  color: var(--accent-deep); background: var(--accent-soft);
+  border-radius: 999px; padding: 2.5px 7px;
+  white-space: nowrap;
+}
+.body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.title {
+  font-size: 15px; font-weight: 700; letter-spacing: -.02em; color: var(--ink);
+  line-height: 1.32; word-break: keep-all;
+}
+.desc {
+  font-size: 12.5px; font-weight: 500; color: var(--muted);
+  line-height: 1.4; word-break: keep-all;
+}
+.chev {
+  flex: 0 0 auto; width: 26px; height: 26px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--cream); color: var(--ink-soft);
+  font-size: 12px; font-weight: 700; border: 1px solid var(--line);
+}
+.row-ico {
+  flex: 0 0 auto; width: 38px; height: 38px; display: grid; place-items: center;
+  border-radius: 12px; font-size: 17px; background: linear-gradient(150deg, #E9F4F0 0%, #FFF1E6 100%);
+}
+.foot { margin-top: 30px; text-align: center; color: var(--muted); }
+.foot .small { margin: 0 0 8px; font-size: 11px; line-height: 1.6; word-break: keep-all; }
+.foot .tiny { margin: 0; font-size: 10.5px; color: #A9A29A; }
+@media (min-width: 520px) {
+  .wrap { padding-left: 24px; padding-right: 24px; }
+  .thumb { width: 72px; height: 88px; }
+  .title { font-size: 15.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .links li { opacity: 1; transform: none; animation: none; }
+  a.card, a.row { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<main class="wrap">
+  <header class="hero">
+    <a href="https://www.instagram.com/herojunjun.xx/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램 프로필 열기">
+      <img class="avatar" src="profile.jpg" alt="@herojunjun.xx 프로필 사진" width="88" height="88" decoding="async">
+    </a>
+    <h1 class="handle"><a href="https://www.instagram.com/herojunjun.xx/" target="_blank" rel="noopener noreferrer">@herojunjun.xx</a></h1>
+    <p class="tagline">오사카·일본 여행 꿀팁 &amp; 티켓 모음</p>
+    <p class="bio">아이랑 다녀온 오사카 여행 기록 · 준비물부터 티켓까지</p>
+    <ul class="chips"><li>오사카</li><li>교토</li><li>가족여행</li></ul>
+  </header>
+
+    <section class="sec" id="tickets">
+      <h2 class="sec-label"><span>예약 링크</span></h2>
+      <ul class="links">
+        <li style="--i:0">
+          <a class="card" href="https://affiliate.klook.com/redirect?aid=61388&amp;aff_adid=1589700&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F82312-amazing-pass-osaka%2F" target="_blank" rel="noopener noreferrer">
+            <span class="thumb"><img src="thumbs/osaka-pass.jpg" alt="도톤보리 야경" width="64" height="80" loading="lazy" decoding="async"></span>
+            <span class="body">
+              <span class="row1"><span class="title">오사카 주유패스 1일권·2일권</span><span class="badge">28,200원~</span></span>
+              <span class="desc">지하철·버스 무제한 · 명소 40곳 무료</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li style="--i:1">
+          <a class="card" href="https://affiliate.klook.com/redirect?aid=61388&amp;aff_adid=1589700&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry%2F" target="_blank" rel="noopener noreferrer">
+            <span class="thumb"><img src="thumbs/usj-ticket.jpg" alt="USJ 지구본" width="64" height="80" loading="lazy" decoding="async"></span>
+            <span class="body">
+              <span class="row1"><span class="title">유니버설 스튜디오 재팬 1일 입장권</span><span class="badge">USJ</span></span>
+              <span class="desc">QR 바로 입장 · 날짜별 가격</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li style="--i:2">
+          <a class="card" href="https://affiliate.klook.com/redirect?aid=61388&amp;aff_adid=1589700&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F3407-universal-studios-japan-express-pass-osaka%2F" target="_blank" rel="noopener noreferrer">
+            <span class="thumb"><img src="thumbs/usj-express.jpg" alt="USJ 익스프레스 입장 줄" width="64" height="80" loading="lazy" decoding="async"></span>
+            <span class="body">
+              <span class="row1"><span class="title">USJ 익스프레스 패스</span><span class="badge">인기</span></span>
+              <span class="desc">닌텐도 월드 입장 보장 · 대기줄 패스</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="sec" id="reels">
+      <h2 class="sec-label"><span>최신 릴스</span></h2>
+      <ul class="links">
+        <li style="--i:3">
+          <a class="row" href="https://www.instagram.com/reel/DgXsSqqNCp0/" target="_blank" rel="noopener noreferrer">
+            <span class="row-ico" aria-hidden="true">🎡</span>
+            <span class="body">
+              <span class="title">아이랑 오사카 USJ 하루 코스</span>
+              <span class="desc">닌텐도 월드 → 미니언 파크 순서</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li style="--i:4">
+          <a class="row" href="https://www.instagram.com/reel/DgXsLakgtXp/" target="_blank" rel="noopener noreferrer">
+            <span class="row-ico" aria-hidden="true">🌐</span>
+            <span class="body">
+              <span class="title">USJ 닌텐도 월드 들어가는 법</span>
+              <span class="desc">정리권·확약권 헷갈릴 때</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li style="--i:5">
+          <a class="row" href="https://www.instagram.com/reel/DgXlcrABeIV/" target="_blank" rel="noopener noreferrer">
+            <span class="row-ico" aria-hidden="true">🚇</span>
+            <span class="body">
+              <span class="title">오사카에서 40곳 무료로 들어가는 법</span>
+              <span class="desc">주유패스 하루 코스</span>
+            </span>
+            <span class="chev" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="foot">
+      <p class="small">이 페이지의 링크는 클룩 파트너스 링크예요. 예약하시면 일정 수수료를 받을 수 있어요.</p>
+      <p class="tiny">© 2026 @herojunjun.xx</p>
+    </footer>
+</main>
+</body>
+</html>
